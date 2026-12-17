@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover and register for college events.">
+  <title>CampusConnect | College Event Management</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header and primary navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">CC</span>
+        <span>Campus<strong>Connect</strong></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main">
+        <ul>
+          <li><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="events.html">Events</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link nav-cta" href="register.html">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <noscript><p class="notice container">Please enable JavaScript to view events and register.</p></noscript>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Welcome to CampusConnect</p>
+          <h1>Your campus is buzzing. <span>Don't miss it.</span></h1>
+          <p class="lead">Find hackathons, cultural nights, tournaments and workshops happening around your college, and reserve your spot in under a minute.</p>
+          <div class="button-row">
+            <a class="btn btn-primary" href="events.html">Explore Events</a>
+            <a class="btn btn-light" href="register.html">Register Now</a>
+          </div>
+        </div>
+        <aside class="next-up" id="next-up" aria-label="Next event"></aside>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="At a glance">
+      <dl class="container stats-grid">
+        <div><dt>Events listed</dt><dd id="stat-events">0</dd></div>
+        <div><dt>Categories</dt><dd id="stat-categories">0</dd></div>
+        <div><dt>Open for registration</dt><dd id="stat-open">0</dd></div>
+      </dl>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Coming soon</p>
+          <h2>Featured upcoming events</h2>
+        </div>
+        <a class="btn btn-outline" href="events.html">View all events</a>
+      </div>
+      <div class="event-grid" id="featured-events"></div>
+    </section>
+
+    <section class="section container">
+      <p class="eyebrow">Find your thing</p>
+      <h2>Discover campus activities</h2>
+      <div class="category-grid">
+          <a class="category-tile cat-technical" href="events.html?category=Technical">
+            <h3>Technical</h3>
+            <p>Hackathons, coding contests and project expos.</p>
+            <span class="tile-link">Explore &rarr;</span>
+          </a>
+          <a class="category-tile cat-cultural" href="events.html?category=Cultural">
+            <h3>Cultural</h3>
+            <p>Music, dance, drama and festival nights.</p>
+            <span class="tile-link">Explore &rarr;</span>
+          </a>
+          <a class="category-tile cat-sports" href="events.html?category=Sports">
+            <h3>Sports</h3>
+            <p>Tournaments and athletics meets.</p>
+            <span class="tile-link">Explore &rarr;</span>
+          </a>
+          <a class="category-tile cat-workshop" href="events.html?category=Workshop">
+            <h3>Workshop</h3>
+            <p>Hands-on sessions that build practical skills.</p>
+            <span class="tile-link">Explore &rarr;</span>
+          </a>
+          <a class="category-tile cat-social" href="events.html?category=Social">
+            <h3>Social</h3>
+            <p>Volunteering, drives and community service.</p>
+            <span class="tile-link">Explore &rarr;</span>
+          </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">CampusConnect</p>
+        <p>Every event on campus, in one place.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copyright container">&copy; <span class="year">2026</span> CampusConnect. A college web development project.</p>
+  </footer>
+</body>
+</html>

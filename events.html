@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse all upcoming college events.">
+  <title>Events | CampusConnect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header and primary navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">CC</span>
+        <span>Campus<strong>Connect</strong></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main">
+        <ul>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="events.html" aria-current="page">Events</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link nav-cta" href="register.html">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <noscript><p class="notice container">Please enable JavaScript to view events and register.</p></noscript>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">What's on</p>
+        <h1>Campus events</h1>
+        <p class="lead">Filter by category or search by name, then open an event for full details.</p>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter by category">
+        <button type="button" class="filter-btn active" data-category="All" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-category="Technical" aria-pressed="false">Technical</button>
+        <button type="button" class="filter-btn" data-category="Cultural" aria-pressed="false">Cultural</button>
+        <button type="button" class="filter-btn" data-category="Sports" aria-pressed="false">Sports</button>
+        <button type="button" class="filter-btn" data-category="Workshop" aria-pressed="false">Workshop</button>
+        <button type="button" class="filter-btn" data-category="Social" aria-pressed="false">Social</button>
+        </div>
+        <div class="search">
+          <label class="visually-hidden" for="event-search">Search events</label>
+          <input type="search" id="event-search" placeholder="Search events...">
+        </div>
+      </div>
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="event-grid" id="event-list"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <h2>No events found</h2>
+        <p>Try another category or search term.</p>
+        <button type="button" class="btn btn-primary" id="reset-filters">Show all events</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">CampusConnect</p>
+        <p>Every event on campus, in one place.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copyright container">&copy; <span class="year">2026</span> CampusConnect. A college web development project.</p>
+  </footer>
+</body>
+</html>
